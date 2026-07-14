@@ -1,0 +1,110 @@
+{
+  "kpis": [
+    {
+      "label": "Active Institutions",
+      "value": "128",
+      "trend": 12.4,
+      "trendLabel": "vs previous month",
+      "icon": "institution"
+    },
+    {
+      "label": "Paid Subscriptions",
+      "value": "94",
+      "trend": 8.2,
+      "trendLabel": "renewal momentum",
+      "icon": "subscription"
+    },
+    {
+      "label": "Seat Utilization",
+      "value": "76%",
+      "trend": 4.8,
+      "trendLabel": "capacity consumed",
+      "icon": "capacity"
+    },
+    {
+      "label": "Open Alerts",
+      "value": "17",
+      "trend": -6.1,
+      "trendLabel": "critical alerts falling",
+      "icon": "alert"
+    }
+  ],
+  "institutionGrowth": [
+    { "label": "Jan", "value": 82 },
+    { "label": "Feb", "value": 91 },
+    { "label": "Mar", "value": 98 },
+    { "label": "Apr", "value": 108 },
+    { "label": "May", "value": 116 },
+    { "label": "Jun", "value": 128 }
+  ],
+  "usageTrend": [
+    { "label": "Jan", "value": 58 },
+    { "label": "Feb", "value": 62 },
+    { "label": "Mar", "value": 67 },
+    { "label": "Apr", "value": 70 },
+    { "label": "May", "value": 73 },
+    { "label": "Jun", "value": 76 }
+  ],
+  "subscriptionMetrics": [
+    { "plan": "Enterprise", "count": 44, "revenueShare": 52 },
+    { "plan": "Professional", "count": 36, "revenueShare": 31 },
+    { "plan": "Pilot", "count": 14, "revenueShare": 17 }
+  ],
+  "capacityInsights": [
+    { "label": "Assessment Attempts", "used": 842000, "total": 1100000, "status": "Healthy" },
+    { "label": "Concurrent Exam Sessions", "used": 18400, "total": 25000, "status": "Watch" },
+    { "label": "Question Bank Storage", "used": 126000, "total": 180000, "status": "Healthy" },
+    { "label": "Evaluator Seats", "used": 3840, "total": 5000, "status": "Healthy" }
+  ],
+  "systemHealth": [
+    { "service": "Mock API Gateway", "uptime": 99.98, "status": "Healthy" },
+    { "service": "Assessment Runtime", "uptime": 99.91, "status": "Healthy" },
+    { "service": "Analytics Pipeline", "uptime": 98.76, "status": "Watch" }
+  ],
+  "activityFeed": [
+    {
+      "title": "Institution onboarding draft saved for Veda Engineering Group",
+      "actor": "Priya Sharma",
+      "timestamp": "14 min ago",
+      "type": "onboarding"
+    },
+    {
+      "title": "Enterprise subscription renewed for North Valley University",
+      "actor": "Rahul Menon",
+      "timestamp": "42 min ago",
+      "type": "subscription"
+    },
+    {
+      "title": "Exam behavior configuration version v12 published",
+      "actor": "Aisha Khan",
+      "timestamp": "1 hr ago",
+      "type": "configuration"
+    },
+    {
+      "title": "Capacity threshold raised for ScholarNet Colleges",
+      "actor": "System",
+      "timestamp": "2 hrs ago",
+      "type": "capacity"
+    }
+  ],
+  "alerts": [
+    {
+      "title": "Seat utilization above 90% for Delta Academy",
+      "severity": "Critical",
+      "status": "Open",
+      "timestamp": "8 min ago"
+    },
+    {
+      "title": "Subscription expires in 5 days for Westbridge College",
+      "severity": "High",
+      "status": "Open",
+      "timestamp": "31 min ago"
+    },
+    {
+      "title": "Question import queue delay detected",
+      "severity": "High",
+      "status": "Investigating",
+      "timestamp": "1 hr ago"
+    }
+  ]
+}

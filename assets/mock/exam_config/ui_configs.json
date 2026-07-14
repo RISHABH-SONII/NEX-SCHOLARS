@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ui_enterprise",
+    "name": "Enterprise Exam UI",
+    "theme": "Standard light assessment theme",
+    "calculator": true,
+    "sectionTimer": true,
+    "questionPalette": true
+  },
+  {
+    "id": "ui_focus",
+    "name": "Focus Mode UI",
+    "theme": "Minimal distraction layout",
+    "calculator": false,
+    "sectionTimer": true,
+    "questionPalette": false
+  }
+]

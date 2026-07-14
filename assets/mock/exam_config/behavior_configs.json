@@ -1,0 +1,18 @@
+[
+  {
+    "id": "behavior_strict",
+    "name": "Strict Assessment",
+    "shuffleQuestions": true,
+    "allowReview": true,
+    "autoSubmit": true,
+    "warningThresholdMinutes": 10
+  },
+  {
+    "id": "behavior_practice",
+    "name": "Practice Friendly",
+    "shuffleQuestions": false,
+    "allowReview": true,
+    "autoSubmit": false,
+    "warningThresholdMinutes": 5
+  }
+]

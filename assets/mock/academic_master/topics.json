@@ -1,0 +1,37 @@
+[
+  {
+    "id": "topic_calculus",
+    "subjectId": "sub_math",
+    "name": "Calculus",
+    "weightage": 28,
+    "status": "Active"
+  },
+  {
+    "id": "topic_algebra",
+    "subjectId": "sub_math",
+    "name": "Linear Algebra",
+    "weightage": 22,
+    "status": "Active"
+  },
+  {
+    "id": "topic_mechanics",
+    "subjectId": "sub_physics",
+    "name": "Mechanics",
+    "weightage": 30,
+    "status": "Active"
+  },
+  {
+    "id": "topic_programming",
+    "subjectId": "sub_cs",
+    "name": "Programming Fundamentals",
+    "weightage": 35,
+    "status": "Active"
+  },
+  {
+    "id": "topic_genetics",
+    "subjectId": "sub_biology",
+    "name": "Genetics",
+    "weightage": 20,
+    "status": "Draft"
+  }
+]

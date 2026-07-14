@@ -1,0 +1,272 @@
+[
+  {
+    "overview": {
+      "id": "sub_nvu",
+      "institutionId": "inst_nvu",
+      "institution": "North Valley University",
+      "plan": "Enterprise",
+      "startDate": "2026-01-01",
+      "expiryDate": "2026-12-31",
+      "usageUsed": 18400,
+      "usageTotal": 25000,
+      "status": "Active",
+      "renewalStatus": "Renewed for FY26",
+      "mrr": 920,
+      "usageTrend": [
+        { "label": "Jan", "value": 58 },
+        { "label": "Feb", "value": 62 },
+        { "label": "Mar", "value": 67 },
+        { "label": "Apr", "value": 70 },
+        { "label": "May", "value": 74 }
+      ],
+      "renewalHistory": [
+        { "date": "2026-01-01", "event": "Enterprise renewal activated", "actor": "Rahul Menon" },
+        { "date": "2025-12-18", "event": "Commercial approval received", "actor": "Priya Sharma" }
+      ],
+      "alerts": []
+    },
+    "institution": { "id": "inst_nvu", "name": "North Valley University", "code": "NVU", "region": "North Zone", "status": "Active" },
+    "scope": [
+      { "label": "Included colleges", "value": "18" },
+      { "label": "Exam groups", "value": "42" },
+      { "label": "Assessment mode", "value": "Hybrid proctored" }
+    ],
+    "usageMetrics": [
+      { "label": "Active seats", "value": "18.4K", "trend": 7.4 },
+      { "label": "Monthly attempts", "value": "92K", "trend": 11.2 },
+      { "label": "Revenue", "value": "₹920K", "trend": 8.2 }
+    ],
+    "analytics": [
+      { "label": "Jan", "value": 58 },
+      { "label": "Feb", "value": 62 },
+      { "label": "Mar", "value": 67 },
+      { "label": "Apr", "value": 70 },
+      { "label": "May", "value": 74 }
+    ],
+    "capacity": [
+      { "label": "Seats", "used": 18400, "total": 25000, "status": "Healthy" },
+      { "label": "Concurrent sessions", "used": 8200, "total": 12000, "status": "Healthy" }
+    ],
+    "activity": [
+      { "title": "Enterprise renewal activated", "actor": "Rahul Menon", "timestamp": "42 min ago" },
+      { "title": "Commercial approval received", "actor": "Priya Sharma", "timestamp": "Dec 18, 2025" }
+    ],
+    "alerts": []
+  },
+  {
+    "overview": {
+      "id": "sub_delta",
+      "institutionId": "inst_delta",
+      "institution": "Delta Academy of Sciences",
+      "plan": "Professional",
+      "startDate": "2025-09-01",
+      "expiryDate": "2026-08-31",
+      "usageUsed": 9200,
+      "usageTotal": 10000,
+      "status": "Active",
+      "renewalStatus": "Capacity upsell recommended",
+      "mrr": 340,
+      "usageTrend": [
+        { "label": "Jan", "value": 72 },
+        { "label": "Feb", "value": 76 },
+        { "label": "Mar", "value": 84 },
+        { "label": "Apr", "value": 88 },
+        { "label": "May", "value": 92 }
+      ],
+      "renewalHistory": [
+        { "date": "2025-09-01", "event": "Professional plan started", "actor": "Meera Iyer" }
+      ],
+      "alerts": ["Usage is above 90% of purchased capacity."]
+    },
+    "institution": { "id": "inst_delta", "name": "Delta Academy of Sciences", "code": "DAS", "region": "West Zone", "status": "Active" },
+    "scope": [
+      { "label": "Included colleges", "value": "6" },
+      { "label": "Exam groups", "value": "19" },
+      { "label": "Assessment mode", "value": "Standard" }
+    ],
+    "usageMetrics": [
+      { "label": "Active seats", "value": "9.2K", "trend": 4.1 },
+      { "label": "Monthly attempts", "value": "41K", "trend": 6.8 },
+      { "label": "Revenue", "value": "₹340K", "trend": 3.4 }
+    ],
+    "analytics": [
+      { "label": "Jan", "value": 72 },
+      { "label": "Feb", "value": 76 },
+      { "label": "Mar", "value": 84 },
+      { "label": "Apr", "value": 88 },
+      { "label": "May", "value": 92 }
+    ],
+    "capacity": [
+      { "label": "Seats", "used": 9200, "total": 10000, "status": "Watch" },
+      { "label": "Concurrent sessions", "used": 4200, "total": 4500, "status": "Critical" }
+    ],
+    "activity": [
+      { "title": "Capacity warning acknowledged", "actor": "System", "timestamp": "28 min ago" },
+      { "title": "Professional plan started", "actor": "Meera Iyer", "timestamp": "Sep 01, 2025" }
+    ],
+    "alerts": [
+      { "title": "Usage is above 90% of purchased capacity.", "severity": "Critical", "status": "Open" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "sub_veda",
+      "institutionId": "inst_veda",
+      "institution": "Veda Engineering Group",
+      "plan": "Enterprise",
+      "startDate": "2026-04-15",
+      "expiryDate": "2027-04-14",
+      "usageUsed": 6400,
+      "usageTotal": 20000,
+      "status": "Active",
+      "renewalStatus": "Implementation stage",
+      "mrr": 780,
+      "usageTrend": [
+        { "label": "Jan", "value": 0 },
+        { "label": "Feb", "value": 0 },
+        { "label": "Mar", "value": 18 },
+        { "label": "Apr", "value": 27 },
+        { "label": "May", "value": 32 }
+      ],
+      "renewalHistory": [
+        { "date": "2026-04-15", "event": "Contract activated", "actor": "Aisha Khan" }
+      ],
+      "alerts": []
+    },
+    "institution": { "id": "inst_veda", "name": "Veda Engineering Group", "code": "VEG", "region": "South Zone", "status": "Implementation" },
+    "scope": [
+      { "label": "Included colleges", "value": "12" },
+      { "label": "Exam groups", "value": "24" },
+      { "label": "Assessment mode", "value": "Implementation sandbox" }
+    ],
+    "usageMetrics": [
+      { "label": "Active seats", "value": "6.4K", "trend": 15.6 },
+      { "label": "Monthly attempts", "value": "18K", "trend": 21.2 },
+      { "label": "Revenue", "value": "₹780K", "trend": 0 }
+    ],
+    "analytics": [
+      { "label": "Jan", "value": 0 },
+      { "label": "Feb", "value": 0 },
+      { "label": "Mar", "value": 18 },
+      { "label": "Apr", "value": 27 },
+      { "label": "May", "value": 32 }
+    ],
+    "capacity": [
+      { "label": "Seats", "used": 6400, "total": 20000, "status": "Healthy" },
+      { "label": "Concurrent sessions", "used": 1900, "total": 9000, "status": "Healthy" }
+    ],
+    "activity": [
+      { "title": "Contract activated", "actor": "Aisha Khan", "timestamp": "Apr 15, 2026" },
+      { "title": "Implementation usage baseline created", "actor": "System", "timestamp": "Yesterday" }
+    ],
+    "alerts": []
+  },
+  {
+    "overview": {
+      "id": "sub_westbridge",
+      "institutionId": "inst_westbridge",
+      "institution": "Westbridge College Network",
+      "plan": "Professional",
+      "startDate": "2025-06-01",
+      "expiryDate": "2026-05-26",
+      "usageUsed": 7100,
+      "usageTotal": 12000,
+      "status": "Expiring",
+      "renewalStatus": "Renewal due in 5 days",
+      "mrr": 410,
+      "usageTrend": [
+        { "label": "Jan", "value": 48 },
+        { "label": "Feb", "value": 52 },
+        { "label": "Mar", "value": 55 },
+        { "label": "Apr", "value": 57 },
+        { "label": "May", "value": 59 }
+      ],
+      "renewalHistory": [
+        { "date": "2026-05-18", "event": "Renewal reminder sent", "actor": "System" },
+        { "date": "2025-06-01", "event": "Professional plan activated", "actor": "Rohan Das" }
+      ],
+      "alerts": ["Subscription expires within 5 days."]
+    },
+    "institution": { "id": "inst_westbridge", "name": "Westbridge College Network", "code": "WCN", "region": "East Zone", "status": "Active" },
+    "scope": [
+      { "label": "Included colleges", "value": "9" },
+      { "label": "Exam groups", "value": "21" },
+      { "label": "Assessment mode", "value": "Standard" }
+    ],
+    "usageMetrics": [
+      { "label": "Active seats", "value": "7.1K", "trend": 2.4 },
+      { "label": "Monthly attempts", "value": "32K", "trend": 5.2 },
+      { "label": "Revenue", "value": "₹410K", "trend": 1.1 }
+    ],
+    "analytics": [
+      { "label": "Jan", "value": 48 },
+      { "label": "Feb", "value": 52 },
+      { "label": "Mar", "value": 55 },
+      { "label": "Apr", "value": 57 },
+      { "label": "May", "value": 59 }
+    ],
+    "capacity": [
+      { "label": "Seats", "used": 7100, "total": 12000, "status": "Healthy" },
+      { "label": "Concurrent sessions", "used": 3200, "total": 5500, "status": "Healthy" }
+    ],
+    "activity": [
+      { "title": "Renewal reminder sent", "actor": "System", "timestamp": "3 hrs ago" },
+      { "title": "Professional plan activated", "actor": "Rohan Das", "timestamp": "Jun 01, 2025" }
+    ],
+    "alerts": [
+      { "title": "Subscription expires within 5 days.", "severity": "High", "status": "Open" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "sub_aurora",
+      "institutionId": "inst_aurora",
+      "institution": "Aurora Technical Institute",
+      "plan": "Pilot",
+      "startDate": "2026-05-01",
+      "expiryDate": "2026-07-31",
+      "usageUsed": 1600,
+      "usageTotal": 3000,
+      "status": "Trial",
+      "renewalStatus": "Pilot success review pending",
+      "mrr": 80,
+      "usageTrend": [
+        { "label": "Jan", "value": 0 },
+        { "label": "Feb", "value": 0 },
+        { "label": "Mar", "value": 0 },
+        { "label": "Apr", "value": 22 },
+        { "label": "May", "value": 53 }
+      ],
+      "renewalHistory": [
+        { "date": "2026-05-01", "event": "Pilot workspace provisioned", "actor": "System" }
+      ],
+      "alerts": []
+    },
+    "institution": { "id": "inst_aurora", "name": "Aurora Technical Institute", "code": "ATI", "region": "North East Zone", "status": "Implementation" },
+    "scope": [
+      { "label": "Included colleges", "value": "3" },
+      { "label": "Exam groups", "value": "8" },
+      { "label": "Assessment mode", "value": "Pilot" }
+    ],
+    "usageMetrics": [
+      { "label": "Active seats", "value": "1.6K", "trend": 18.1 },
+      { "label": "Monthly attempts", "value": "4.2K", "trend": 24 },
+      { "label": "Revenue", "value": "₹80K", "trend": 0 }
+    ],
+    "analytics": [
+      { "label": "Jan", "value": 0 },
+      { "label": "Feb", "value": 0 },
+      { "label": "Mar", "value": 0 },
+      { "label": "Apr", "value": 22 },
+      { "label": "May", "value": 53 }
+    ],
+    "capacity": [
+      { "label": "Seats", "used": 1600, "total": 3000, "status": "Healthy" },
+      { "label": "Concurrent sessions", "used": 600, "total": 1200, "status": "Healthy" }
+    ],
+    "activity": [
+      { "title": "Pilot workspace provisioned", "actor": "System", "timestamp": "Yesterday" }
+    ],
+    "alerts": []
+  }
+]

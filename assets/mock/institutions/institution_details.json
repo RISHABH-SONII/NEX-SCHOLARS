@@ -1,0 +1,385 @@
+[
+  {
+    "overview": {
+      "id": "inst_nvu",
+      "name": "North Valley University",
+      "code": "NVU",
+      "region": "North Zone",
+      "subscriptionPlan": "Enterprise",
+      "subscriptionStatus": "Renewed",
+      "capacityUsed": 18400,
+      "capacityTotal": 25000,
+      "status": "Active",
+      "lastActivity": "12 min ago",
+      "colleges": 18,
+      "examGroups": 42,
+      "metrics": [
+        { "label": "Active Students", "value": "18.4K", "trend": 7.4 },
+        { "label": "Exam Attempts", "value": "92K", "trend": 11.2 },
+        { "label": "Completion Rate", "value": "88%", "trend": 3.6 },
+        { "label": "Seat Usage", "value": "74%", "trend": 5.1 }
+      ],
+      "activity": [
+        { "title": "Subscription renewal approved", "timestamp": "42 min ago", "actor": "Rahul Menon" },
+        { "title": "College mapping updated", "timestamp": "2 hrs ago", "actor": "Priya Sharma" },
+        { "title": "Exam group added for engineering semester VI", "timestamp": "Yesterday", "actor": "Aisha Khan" }
+      ],
+      "alerts": [
+        { "title": "Analytics queue delay above threshold", "severity": "High", "status": "Investigating" }
+      ]
+    },
+    "colleges": [
+      { "id": "college_nvu_eng", "name": "North Valley College of Engineering", "status": "Active", "students": 7200 },
+      { "id": "college_nvu_mgmt", "name": "North Valley School of Management", "status": "Active", "students": 4100 },
+      { "id": "college_nvu_science", "name": "North Valley Science Institute", "status": "Active", "students": 3650 }
+    ],
+    "examGroups": [
+      { "id": "exam_nvu_sem6", "name": "Engineering Semester VI", "schedule": "Jun 03 - Jun 18, 2026", "status": "Ready" },
+      { "id": "exam_nvu_mba", "name": "MBA Trimester Assessment", "schedule": "Jun 10 - Jun 15, 2026", "status": "Review" },
+      { "id": "exam_nvu_foundation", "name": "Foundation Science Batch", "schedule": "Jul 01 - Jul 08, 2026", "status": "Draft" }
+    ],
+    "mappings": [
+      { "college": "North Valley College of Engineering", "examGroup": "Engineering Semester VI", "academicScope": "B.Tech CSE, ECE, ME", "status": "Mapped" },
+      { "college": "North Valley School of Management", "examGroup": "MBA Trimester Assessment", "academicScope": "MBA Year I", "status": "Mapped" },
+      { "college": "North Valley Science Institute", "examGroup": "Foundation Science Batch", "academicScope": "B.Sc Foundation", "status": "Pending review" }
+    ],
+    "subscriptions": [
+      { "id": "sub_nvu", "plan": "Enterprise", "status": "Active", "expiryDate": "2026-12-31", "usageUsed": 18400, "usageTotal": 25000 }
+    ],
+    "analytics": [
+      { "label": "Jan", "attempts": 58, "completion": 81 },
+      { "label": "Feb", "attempts": 64, "completion": 83 },
+      { "label": "Mar", "attempts": 72, "completion": 85 },
+      { "label": "Apr", "attempts": 81, "completion": 87 },
+      { "label": "May", "attempts": 92, "completion": 88 }
+    ],
+    "alerts": [
+      { "title": "Analytics queue delay above threshold", "severity": "High", "status": "Investigating" }
+    ],
+    "activity": [
+      { "title": "Subscription renewal approved", "timestamp": "42 min ago", "actor": "Rahul Menon" },
+      { "title": "College mapping updated", "timestamp": "2 hrs ago", "actor": "Priya Sharma" },
+      { "title": "Exam group added for engineering semester VI", "timestamp": "Yesterday", "actor": "Aisha Khan" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_delta",
+      "name": "Delta Academy of Sciences",
+      "code": "DAS",
+      "region": "West Zone",
+      "subscriptionPlan": "Professional",
+      "subscriptionStatus": "Active",
+      "capacityUsed": 9200,
+      "capacityTotal": 10000,
+      "status": "Active",
+      "lastActivity": "28 min ago",
+      "colleges": 6,
+      "examGroups": 19,
+      "metrics": [
+        { "label": "Active Students", "value": "9.2K", "trend": 4.1 },
+        { "label": "Exam Attempts", "value": "41K", "trend": 6.8 },
+        { "label": "Completion Rate", "value": "84%", "trend": 1.8 },
+        { "label": "Seat Usage", "value": "92%", "trend": 10.3 }
+      ],
+      "activity": [
+        { "title": "Capacity warning acknowledged", "timestamp": "28 min ago", "actor": "System" },
+        { "title": "Question bank import completed", "timestamp": "4 hrs ago", "actor": "Meera Iyer" }
+      ],
+      "alerts": [
+        { "title": "Seat utilization above 90%", "severity": "Critical", "status": "Open" }
+      ]
+    },
+    "colleges": [
+      { "id": "college_delta_science", "name": "Delta College of Applied Sciences", "status": "Active", "students": 3800 },
+      { "id": "college_delta_life", "name": "Delta Life Sciences Center", "status": "Active", "students": 2700 }
+    ],
+    "examGroups": [
+      { "id": "exam_delta_bsc", "name": "B.Sc Core Assessment", "schedule": "Jun 08 - Jun 14, 2026", "status": "Ready" },
+      { "id": "exam_delta_lab", "name": "Lab Readiness Assessment", "schedule": "Jun 20 - Jun 22, 2026", "status": "Draft" }
+    ],
+    "mappings": [
+      { "college": "Delta College of Applied Sciences", "examGroup": "B.Sc Core Assessment", "academicScope": "Physics, Chemistry, Mathematics", "status": "Mapped" },
+      { "college": "Delta Life Sciences Center", "examGroup": "Lab Readiness Assessment", "academicScope": "Biotech Year II", "status": "Mapped" }
+    ],
+    "subscriptions": [
+      { "id": "sub_delta", "plan": "Professional", "status": "Active", "expiryDate": "2026-08-31", "usageUsed": 9200, "usageTotal": 10000 }
+    ],
+    "analytics": [
+      { "label": "Jan", "attempts": 26, "completion": 78 },
+      { "label": "Feb", "attempts": 31, "completion": 80 },
+      { "label": "Mar", "attempts": 36, "completion": 82 },
+      { "label": "Apr", "attempts": 39, "completion": 83 },
+      { "label": "May", "attempts": 41, "completion": 84 }
+    ],
+    "alerts": [
+      { "title": "Seat utilization above 90%", "severity": "Critical", "status": "Open" }
+    ],
+    "activity": [
+      { "title": "Capacity warning acknowledged", "timestamp": "28 min ago", "actor": "System" },
+      { "title": "Question bank import completed", "timestamp": "4 hrs ago", "actor": "Meera Iyer" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_veda",
+      "name": "Veda Engineering Group",
+      "code": "VEG",
+      "region": "South Zone",
+      "subscriptionPlan": "Enterprise",
+      "subscriptionStatus": "Implementation",
+      "capacityUsed": 6400,
+      "capacityTotal": 20000,
+      "status": "Implementation",
+      "lastActivity": "1 hr ago",
+      "colleges": 12,
+      "examGroups": 24,
+      "metrics": [
+        { "label": "Active Students", "value": "6.4K", "trend": 15.6 },
+        { "label": "Exam Attempts", "value": "18K", "trend": 21.2 },
+        { "label": "Completion Rate", "value": "79%", "trend": 2.9 },
+        { "label": "Seat Usage", "value": "32%", "trend": 8.4 }
+      ],
+      "activity": [
+        { "title": "Onboarding draft saved", "timestamp": "1 hr ago", "actor": "Priya Sharma" },
+        { "title": "Exam group mapping reviewed", "timestamp": "Yesterday", "actor": "Aisha Khan" }
+      ],
+      "alerts": []
+    },
+    "colleges": [
+      { "id": "college_veda_main", "name": "Veda Institute of Engineering", "status": "Implementation", "students": 4200 },
+      { "id": "college_veda_poly", "name": "Veda Polytechnic Campus", "status": "Implementation", "students": 2200 }
+    ],
+    "examGroups": [
+      { "id": "exam_veda_launch", "name": "Launch Readiness Mock", "schedule": "Jun 12 - Jun 16, 2026", "status": "Review" },
+      { "id": "exam_veda_core", "name": "Core Engineering Semester IV", "schedule": "Jul 04 - Jul 19, 2026", "status": "Draft" }
+    ],
+    "mappings": [
+      { "college": "Veda Institute of Engineering", "examGroup": "Launch Readiness Mock", "academicScope": "All launch cohorts", "status": "Mapped" },
+      { "college": "Veda Polytechnic Campus", "examGroup": "Core Engineering Semester IV", "academicScope": "Diploma Year II", "status": "Pending review" }
+    ],
+    "subscriptions": [
+      { "id": "sub_veda", "plan": "Enterprise", "status": "Active", "expiryDate": "2027-04-14", "usageUsed": 6400, "usageTotal": 20000 }
+    ],
+    "analytics": [
+      { "label": "Jan", "attempts": 0, "completion": 0 },
+      { "label": "Feb", "attempts": 0, "completion": 0 },
+      { "label": "Mar", "attempts": 8, "completion": 71 },
+      { "label": "Apr", "attempts": 13, "completion": 76 },
+      { "label": "May", "attempts": 18, "completion": 79 }
+    ],
+    "alerts": [],
+    "activity": [
+      { "title": "Onboarding draft saved", "timestamp": "1 hr ago", "actor": "Priya Sharma" },
+      { "title": "Exam group mapping reviewed", "timestamp": "Yesterday", "actor": "Aisha Khan" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_westbridge",
+      "name": "Westbridge College Network",
+      "code": "WCN",
+      "region": "East Zone",
+      "subscriptionPlan": "Professional",
+      "subscriptionStatus": "Expires soon",
+      "capacityUsed": 7100,
+      "capacityTotal": 12000,
+      "status": "Active",
+      "lastActivity": "3 hrs ago",
+      "colleges": 9,
+      "examGroups": 21,
+      "metrics": [
+        { "label": "Active Students", "value": "7.1K", "trend": 2.4 },
+        { "label": "Exam Attempts", "value": "32K", "trend": 5.2 },
+        { "label": "Completion Rate", "value": "82%", "trend": -1.1 },
+        { "label": "Seat Usage", "value": "59%", "trend": 3.7 }
+      ],
+      "activity": [
+        { "title": "Renewal reminder sent", "timestamp": "3 hrs ago", "actor": "System" },
+        { "title": "Settings updated", "timestamp": "2 days ago", "actor": "Rohan Das" }
+      ],
+      "alerts": [
+        { "title": "Subscription expires in 5 days", "severity": "High", "status": "Open" }
+      ]
+    },
+    "colleges": [
+      { "id": "college_westbridge_main", "name": "Westbridge Main College", "status": "Active", "students": 3600 },
+      { "id": "college_westbridge_east", "name": "Westbridge East Campus", "status": "Active", "students": 3500 }
+    ],
+    "examGroups": [
+      { "id": "exam_westbridge_term", "name": "Term End Assessment", "schedule": "May 24 - May 30, 2026", "status": "Ready" },
+      { "id": "exam_westbridge_makeup", "name": "Make-up Assessment", "schedule": "Jun 04 - Jun 06, 2026", "status": "Draft" }
+    ],
+    "mappings": [
+      { "college": "Westbridge Main College", "examGroup": "Term End Assessment", "academicScope": "All departments", "status": "Mapped" },
+      { "college": "Westbridge East Campus", "examGroup": "Make-up Assessment", "academicScope": "Pending attempts", "status": "Mapped" }
+    ],
+    "subscriptions": [
+      { "id": "sub_westbridge", "plan": "Professional", "status": "Expiring", "expiryDate": "2026-05-26", "usageUsed": 7100, "usageTotal": 12000 }
+    ],
+    "analytics": [
+      { "label": "Jan", "attempts": 22, "completion": 79 },
+      { "label": "Feb", "attempts": 25, "completion": 80 },
+      { "label": "Mar", "attempts": 27, "completion": 81 },
+      { "label": "Apr", "attempts": 29, "completion": 82 },
+      { "label": "May", "attempts": 32, "completion": 82 }
+    ],
+    "alerts": [
+      { "title": "Subscription expires in 5 days", "severity": "High", "status": "Open" }
+    ],
+    "activity": [
+      { "title": "Renewal reminder sent", "timestamp": "3 hrs ago", "actor": "System" },
+      { "title": "Settings updated", "timestamp": "2 days ago", "actor": "Rohan Das" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_scholarnet",
+      "name": "ScholarNet Colleges",
+      "code": "SNC",
+      "region": "Central Zone",
+      "subscriptionPlan": "Enterprise",
+      "subscriptionStatus": "Active",
+      "capacityUsed": 12600,
+      "capacityTotal": 18000,
+      "status": "Active",
+      "lastActivity": "5 hrs ago",
+      "colleges": 15,
+      "examGroups": 38,
+      "metrics": [
+        { "label": "Active Students", "value": "12.6K", "trend": 9.2 },
+        { "label": "Exam Attempts", "value": "73K", "trend": 12.5 },
+        { "label": "Completion Rate", "value": "91%", "trend": 4.4 },
+        { "label": "Seat Usage", "value": "70%", "trend": 2.5 }
+      ],
+      "activity": [
+        { "title": "Capacity threshold raised", "timestamp": "5 hrs ago", "actor": "System" },
+        { "title": "New concept hierarchy imported", "timestamp": "Yesterday", "actor": "Neha Kapoor" }
+      ],
+      "alerts": []
+    },
+    "colleges": [
+      { "id": "college_scholar_liberal", "name": "ScholarNet Liberal Arts College", "status": "Active", "students": 5400 },
+      { "id": "college_scholar_business", "name": "ScholarNet Business School", "status": "Active", "students": 4200 }
+    ],
+    "examGroups": [
+      { "id": "exam_scholar_core", "name": "Core Curriculum Assessment", "schedule": "Jun 14 - Jun 25, 2026", "status": "Ready" }
+    ],
+    "mappings": [
+      { "college": "ScholarNet Liberal Arts College", "examGroup": "Core Curriculum Assessment", "academicScope": "Year I and II", "status": "Mapped" }
+    ],
+    "subscriptions": [],
+    "analytics": [
+      { "label": "Jan", "attempts": 51, "completion": 87 },
+      { "label": "Feb", "attempts": 58, "completion": 88 },
+      { "label": "Mar", "attempts": 64, "completion": 89 },
+      { "label": "Apr", "attempts": 68, "completion": 90 },
+      { "label": "May", "attempts": 73, "completion": 91 }
+    ],
+    "alerts": [],
+    "activity": [
+      { "title": "Capacity threshold raised", "timestamp": "5 hrs ago", "actor": "System" },
+      { "title": "New concept hierarchy imported", "timestamp": "Yesterday", "actor": "Neha Kapoor" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_aurora",
+      "name": "Aurora Technical Institute",
+      "code": "ATI",
+      "region": "North East Zone",
+      "subscriptionPlan": "Pilot",
+      "subscriptionStatus": "Trial",
+      "capacityUsed": 1600,
+      "capacityTotal": 3000,
+      "status": "Implementation",
+      "lastActivity": "Yesterday",
+      "colleges": 3,
+      "examGroups": 8,
+      "metrics": [
+        { "label": "Active Students", "value": "1.6K", "trend": 18.1 },
+        { "label": "Exam Attempts", "value": "4.2K", "trend": 24.0 },
+        { "label": "Completion Rate", "value": "76%", "trend": 6.2 },
+        { "label": "Seat Usage", "value": "53%", "trend": 12.1 }
+      ],
+      "activity": [
+        { "title": "Pilot workspace provisioned", "timestamp": "Yesterday", "actor": "System" }
+      ],
+      "alerts": []
+    },
+    "colleges": [
+      { "id": "college_aurora_main", "name": "Aurora Main Campus", "status": "Pilot", "students": 1600 }
+    ],
+    "examGroups": [
+      { "id": "exam_aurora_pilot", "name": "Pilot Benchmark Assessment", "schedule": "Jun 02 - Jun 04, 2026", "status": "Ready" }
+    ],
+    "mappings": [
+      { "college": "Aurora Main Campus", "examGroup": "Pilot Benchmark Assessment", "academicScope": "Pilot cohort", "status": "Mapped" }
+    ],
+    "subscriptions": [
+      { "id": "sub_aurora", "plan": "Pilot", "status": "Trial", "expiryDate": "2026-07-31", "usageUsed": 1600, "usageTotal": 3000 }
+    ],
+    "analytics": [
+      { "label": "Jan", "attempts": 0, "completion": 0 },
+      { "label": "Feb", "attempts": 0, "completion": 0 },
+      { "label": "Mar", "attempts": 0, "completion": 0 },
+      { "label": "Apr", "attempts": 2, "completion": 72 },
+      { "label": "May", "attempts": 4.2, "completion": 76 }
+    ],
+    "alerts": [],
+    "activity": [
+      { "title": "Pilot workspace provisioned", "timestamp": "Yesterday", "actor": "System" }
+    ]
+  },
+  {
+    "overview": {
+      "id": "inst_heritage",
+      "name": "Heritage Arts University",
+      "code": "HAU",
+      "region": "West Zone",
+      "subscriptionPlan": "Professional",
+      "subscriptionStatus": "Suspended billing",
+      "capacityUsed": 2200,
+      "capacityTotal": 8000,
+      "status": "Suspended",
+      "lastActivity": "4 days ago",
+      "colleges": 5,
+      "examGroups": 11,
+      "metrics": [
+        { "label": "Active Students", "value": "2.2K", "trend": -8.2 },
+        { "label": "Exam Attempts", "value": "9.4K", "trend": -5.7 },
+        { "label": "Completion Rate", "value": "71%", "trend": -2.6 },
+        { "label": "Seat Usage", "value": "28%", "trend": -6.9 }
+      ],
+      "activity": [
+        { "title": "Institution suspended", "timestamp": "4 days ago", "actor": "Operations" }
+      ],
+      "alerts": [
+        { "title": "Billing verification pending", "severity": "High", "status": "Open" }
+      ]
+    },
+    "colleges": [
+      { "id": "college_heritage_arts", "name": "Heritage School of Arts", "status": "Suspended", "students": 2200 }
+    ],
+    "examGroups": [
+      { "id": "exam_heritage_archived", "name": "Archived Assessment Window", "schedule": "Paused", "status": "Suspended" }
+    ],
+    "mappings": [
+      { "college": "Heritage School of Arts", "examGroup": "Archived Assessment Window", "academicScope": "All active batches", "status": "Suspended" }
+    ],
+    "subscriptions": [],
+    "analytics": [
+      { "label": "Jan", "attempts": 15, "completion": 76 },
+      { "label": "Feb", "attempts": 13, "completion": 74 },
+      { "label": "Mar", "attempts": 11, "completion": 72 },
+      { "label": "Apr", "attempts": 10, "completion": 71 },
+      { "label": "May", "attempts": 9.4, "completion": 71 }
+    ],
+    "alerts": [
+      { "title": "Billing verification pending", "severity": "High", "status": "Open" }
+    ],
+    "activity": [
+      { "title": "Institution suspended", "timestamp": "4 days ago", "actor": "Operations" }
+    ]
+  }
+]

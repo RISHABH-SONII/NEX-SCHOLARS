@@ -1,0 +1,46 @@
+[
+  {
+    "id": "alert_capacity_delta",
+    "title": "Seat utilization above 90%",
+    "institution": "Delta Academy of Sciences",
+    "severity": "Critical",
+    "status": "Open",
+    "category": "Capacity",
+    "timestamp": "8 min ago",
+    "description": "Delta Academy has crossed 90% of purchased assessment capacity. Renewal or temporary capacity expansion is recommended.",
+    "timeline": ["Threshold crossed at 09:04", "Alert routed to operations", "Awaiting capacity decision"]
+  },
+  {
+    "id": "alert_renewal_westbridge",
+    "title": "Subscription expires in 5 days",
+    "institution": "Westbridge College Network",
+    "severity": "High",
+    "status": "Open",
+    "category": "Subscription",
+    "timestamp": "31 min ago",
+    "description": "The subscription is nearing expiry and has not moved to renewal-approved state.",
+    "timeline": ["Reminder sent", "Account owner notified", "Renewal queue updated"]
+  },
+  {
+    "id": "alert_queue_import",
+    "title": "Question import queue delay detected",
+    "institution": "ScholarNet Colleges",
+    "severity": "High",
+    "status": "Investigating",
+    "category": "Operations",
+    "timestamp": "1 hr ago",
+    "description": "The import queue is processing slower than the expected service threshold.",
+    "timeline": ["Queue delay detected", "Worker pool health checked", "Investigation active"]
+  },
+  {
+    "id": "alert_billing_heritage",
+    "title": "Billing verification pending",
+    "institution": "Heritage Arts University",
+    "severity": "Medium",
+    "status": "Acknowledged",
+    "category": "Billing",
+    "timestamp": "4 days ago",
+    "description": "Billing verification is pending for a suspended institution.",
+    "timeline": ["Institution suspended", "Billing task assigned", "Awaiting finance confirmation"]
+  }
+]

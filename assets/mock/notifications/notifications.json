@@ -1,0 +1,52 @@
+[
+  {
+    "id": "notif_renewal",
+    "title": "Renewal reminder sent",
+    "body": "Westbridge College Network received the automated renewal reminder for the upcoming subscription expiry.",
+    "category": "Subscription",
+    "timestamp": "31 min ago",
+    "group": "Today",
+    "read": false,
+    "priority": "High"
+  },
+  {
+    "id": "notif_capacity",
+    "title": "Capacity threshold exceeded",
+    "body": "Delta Academy of Sciences crossed the configured 90% usage threshold.",
+    "category": "Alert",
+    "timestamp": "8 min ago",
+    "group": "Today",
+    "read": false,
+    "priority": "Critical"
+  },
+  {
+    "id": "notif_config",
+    "title": "Exam behavior version published",
+    "body": "Behavior configuration v12 was published and is available for mapped exam groups.",
+    "category": "Configuration",
+    "timestamp": "1 hr ago",
+    "group": "Today",
+    "read": true,
+    "priority": "Medium"
+  },
+  {
+    "id": "notif_onboarding",
+    "title": "Onboarding draft saved",
+    "body": "Veda Engineering Group onboarding draft has been saved with colleges and exam groups.",
+    "category": "Institution",
+    "timestamp": "Yesterday",
+    "group": "Yesterday",
+    "read": false,
+    "priority": "Medium"
+  },
+  {
+    "id": "notif_mapping",
+    "title": "Academic hierarchy imported",
+    "body": "ScholarNet Colleges imported a new concept hierarchy for semester exams.",
+    "category": "Configuration",
+    "timestamp": "Yesterday",
+    "group": "Yesterday",
+    "read": true,
+    "priority": "Low"
+  }
+]

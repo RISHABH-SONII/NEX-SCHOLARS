@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rule_engineering_core",
+    "name": "Engineering Core Assessment",
+    "category": "Semester Exam",
+    "status": "Active",
+    "maxQuestions": 100,
+    "durationMinutes": 180,
+    "negativeMarking": true,
+    "dependencies": ["Technical section requires topic weightage validation"]
+  },
+  {
+    "id": "rule_aptitude_screening",
+    "name": "Aptitude Screening",
+    "category": "Placement",
+    "status": "Active",
+    "maxQuestions": 60,
+    "durationMinutes": 75,
+    "negativeMarking": false,
+    "dependencies": []
+  },
+  {
+    "id": "rule_medical_mock",
+    "name": "Medical Mock Test",
+    "category": "Practice",
+    "status": "Review",
+    "maxQuestions": 180,
+    "durationMinutes": 200,
+    "negativeMarking": true,
+    "dependencies": ["Question bank coverage below configured threshold"]
+  },
+  {
+    "id": "rule_quick_diagnostic",
+    "name": "Quick Diagnostic",
+    "category": "Diagnostic",
+    "status": "Draft",
+    "maxQuestions": 30,
+    "durationMinutes": 35,
+    "negativeMarking": false,
+    "dependencies": []
+  }
+]

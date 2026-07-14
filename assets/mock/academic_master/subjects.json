@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sub_math",
+    "name": "Mathematics",
+    "code": "MATH",
+    "domain": "Engineering Foundation",
+    "status": "Active"
+  },
+  {
+    "id": "sub_physics",
+    "name": "Physics",
+    "code": "PHY",
+    "domain": "Science Foundation",
+    "status": "Active"
+  },
+  {
+    "id": "sub_cs",
+    "name": "Computer Science",
+    "code": "CS",
+    "domain": "Engineering Core",
+    "status": "Active"
+  },
+  {
+    "id": "sub_biology",
+    "name": "Biology",
+    "code": "BIO",
+    "domain": "Medical Foundation",
+    "status": "Draft"
+  }
+]
